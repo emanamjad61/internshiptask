@@ -67,6 +67,6 @@ On the current environment, the script was run successfully on 1,977 samples and
 - The first run requires internet access because scikit-learn downloads the dataset if it is not already cached locally.
 - A binary classification task was chosen to keep the solution simple and easy to explain.
 
-## Repository Notes
 
-If you want to submit this for an internship task, push the repository to GitHub and include the repo link in the form requested by the submission instructions.
+
+
